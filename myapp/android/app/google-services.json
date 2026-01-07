@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "30175948308",
+    "project_id": "evm-d3a89",
+    "storage_bucket": "evm-d3a89.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30175948308:android:8737629c407092890e0101",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCquqFFtzx-ROsWDWqXWjUA7-wdpd4j3OM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
